@@ -1,0 +1,70 @@
+{
+  "akari-cli": {
+    "pushed_at": "2026-12-16T04:54:34Z",
+    "stargazers_count": 2
+  },
+  "mystia-izakaya-es": {
+    "pushed_at": "2026-12-21T21:11:49Z",
+    "stargazers_count": 1
+  },
+  "mystia-izakaya-es/releases": [
+    {
+      "tag_name": "v1.0.2",
+      "published_at": "2026-12-21T21:10:14Z",
+      "body": "[**Descargar el parche completo 1.0.2 para Windows de 64 bits**](https://github.com/AKUUMI/mystia-izakaya-es/releases/download/v1.0.2/Mystia-Espanol-1.0.2-Completo-Windows-x64.zip)\r\n\r\n**Para instalar, descarga solo el archivo que termina en .zip.** El archivo que termina en .sha256 es opcional y no se instala. El ZIP incluye BepInEx y todas las correcciones anteriores. Con el juego base basta. La traducción de los DLC todavía es parcial. Los iré traduciendo conforme los vaya comprando.\r\n\r\nRevisé 113 textos. Corregí errores de traducción, traduje más líneas que seguían en inglés y acorté etiquetas que se superponían en los menús.\r\n\r\n1. Cierra el juego. En tu biblioteca de Steam, haz clic derecho en el juego y selecciona **Administrar → Explorar archivos locales**.\r\n2. Abre el ZIP y arrastra todo su contenido a esa carpeta. **BepInEx** y **winhttp.dll** deben quedar junto a **Touhou Mystia Izakaya.exe**.\r\n3. Abre el juego desde Steam con el idioma en **English**. El primer inicio puede tardar unos minutos mientras BepInEx descarga las bibliotecas de Unity desde unity.bepinex.dev.\r\n\r\nSi ya tienes la 1.0 o la 1.0.1, cierra el juego y copia la carpeta **BepInEx/MystiaEsp** del ZIP dentro de **BepInEx**, reemplazando los textos. Si vienes de la beta o ya usas otros mods con BepInEx compatible, copia también **BepInEx/plugins/MystiaEsp.dll** en **BepInEx/plugins**. Conserva la configuración de tus otros mods.\r\n\r\n**¿Qué es el SHA-256?** Es una huella digital del ZIP. El archivo .sha256 contiene el código que aparece abajo. Si quieres comprobar la descarga, abre PowerShell en la carpeta donde guardaste el ZIP y ejecuta este comando.\r\n\r\n    Get-FileHash .\\Mystia-Espanol-1.0.2-Completo-Windows-x64.zip -Algorithm SHA256\r\n\r\nCompara el valor de Hash con el siguiente código. Las mayúsculas y minúsculas dan igual. Si no coincide, no instales ese ZIP y vuelve a descargarlo desde GitHub.\r\n\r\n    22a150c224208c054e7ebec8d0a2493abfa9d95c333ef50423d799ebc0051be9",
+      "html_url": "https://github.com/AKUUMI/mystia-izakaya-es/releases/tag/v1.0.2",
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "Mystia-Espanol-1.0.2-Completo-Windows-x64.zip",
+          "browser_download_url": "https://github.com/AKUUMI/mystia-izakaya-es/releases/download/v1.0.2/Mystia-Espanol-1.0.2-Completo-Windows-x64.zip",
+          "download_count": 1,
+          "digest": "sha256:22a150c224208c054e7ebec8d0a2493abfa9d95c333ef50423d799ebc0051be9"
+        },
+        {
+          "name": "Mystia-Espanol-1.0.2-Completo-Windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/AKUUMI/mystia-izakaya-es/releases/download/v1.0.2/Mystia-Espanol-1.0.2-Completo-Windows-x64.zip.sha256",
+          "download_count": 1,
+          "digest": "sha256:ffd4f582410bce8fbedfaa836e22201f6146e56dac705d05f4804686bb65ae30"
+        }
+      ]
+    },
+    {
+      "tag_name": "v1.0.0",
+      "published_at": "2026-12-11T17:41:37Z",
+      "body": "Ya salió la 1.0 del parche en español latino para el juego base en Steam para Windows (64 bits).\r\n\r\nCorregí las letras que se perdían en las fichas de recetas. Probé «Económico», «Acuático» y «Porción pequeña» dentro del juego. Ya se ven completas con la misma letra manuscrita.\r\n\r\nSi ya tenías la beta, cierra el juego y extrae `Mystia-Actualizacion-1.0.zip` en la carpeta del juego. Acepta reemplazar el archivo del parche. Tu partida se guarda aparte.\r\n\r\nSi lo instalas por primera vez, extrae primero el [ZIP base](https://github.com/AKUUMI/mystia-izakaya-es/releases/download/v1.0.0-beta.1/Mystia-Espanol-Windows-x64.zip) y encima el ZIP de actualización.\r\n\r\nTodavía me falta revisar una partida completa. Si ves algo raro, dime dónde apareció. Gracias a quienes probaron el parche y me avisaron.",
+      "html_url": "https://github.com/AKUUMI/mystia-izakaya-es/releases/tag/v1.0.0",
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "Mystia-Actualizacion-1.0.zip",
+          "browser_download_url": "https://github.com/AKUUMI/mystia-izakaya-es/releases/download/v1.0.0/Mystia-Actualizacion-1.0.zip",
+          "download_count": 10,
+          "digest": "sha256:43ad0898e9c79cc037cd58d1849d468adea98bf632286ab06e18238fad4271ba"
+        }
+      ]
+    },
+    {
+      "tag_name": "v1.0.0-beta.1",
+      "published_at": "2026-12-10T08:14:19Z",
+      "body": "Primera beta en español latinoamericano del juego base para Steam en Windows de 64 bits.\r\n\r\nDescarga `Mystia-Espanol-Windows-x64.zip` y extrae su contenido junto al ejecutable del juego. El ZIP incluye BepInEx. Abre el juego desde Steam.\r\n\r\nLa traducción está validada en los archivos. Quedan pendientes la prueba de este ZIP en una instalación limpia y la revisión en una partida completa. Si encuentras algo, abre un Issue con una captura y el lugar donde apareció.",
+      "html_url": "https://github.com/AKUUMI/mystia-izakaya-es/releases/tag/v1.0.0-beta.1",
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "Mystia-Espanol-Windows-x64.zip",
+          "browser_download_url": "https://github.com/AKUUMI/mystia-izakaya-es/releases/download/v1.0.0-beta.1/Mystia-Espanol-Windows-x64.zip",
+          "download_count": 28,
+          "digest": "sha256:309a6a3eb3d1a08085218a6e4af21f10ec12edaa26d4622d383075bcda91e2ca"
+        }
+      ]
+    }
+  ],
+  "profile": {
+    "login": "AKUUMI",
+    "name": "AKUMI ",
+    "html_url": "https://github.com/AKUUMI",
+    "avatar_url": "https://avatars.githubusercontent.com/u/228841936?v=4",
+    "bio": "꒰ 壊れそう ꒱ AKUMI · systems student"
+  }
+}

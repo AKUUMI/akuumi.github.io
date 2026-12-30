@@ -1,0 +1,46 @@
+{
+  "/": [
+    "AKUMI · Traducciones, software y música",
+    "Sitio oficial de AKUMI, desarrollador independiente, traductor de videojuegos y productor musical de México."
+  ],
+  "/traducciones/": [
+    "Traducciones de AKUMI · Touhou Mystia’s Izakaya",
+    "Parche de Touhou Mystia’s Izakaya en español latino para Windows. Descargas e instrucciones de instalación."
+  ],
+  "/proyectos/": [
+    "Proyectos de AKUMI",
+    "Proyectos de software de AKUMI y documentación de Akari CLI para ver anime desde la terminal."
+  ],
+  "/proyectos/akari/": [
+    "Akari CLI · AKUMI",
+    "Cliente en español para ver anime desde la terminal. Código público y documentación de Akari CLI."
+  ],
+  "/devlog/": [
+    "Diario de desarrollo · AKUMI",
+    "Notas de desarrollo sobre Akari CLI y las versiones de la traducción de Touhou Mystia’s Izakaya."
+  ],
+  "/sobre-mi/": [
+    "¿Quién es AKUMI? · Sobre mí",
+    "Conoce a AKUMI, sus traducciones al español latino, proyectos de programación y su música como productor (AKUMI-P) y cantante (AKAZUK1N)."
+  ],
+  "/links/": [
+    "Enlaces · AKUMI",
+    "Perfil oficial de AKUMI en GitHub, enlaces de Touhou Mystia’s Izakaya y sitios recomendados."
+  ],
+  "/devlog/2026-12-10/": [
+    "Primera beta de Mystia · Devlog de AKUMI",
+    "Diario de AKUMI del 2026-12-10. Primera beta de Mystia. Notas de la traducción de Touhou Mystia’s Izakaya."
+  ],
+  "/devlog/2026-12-11/": [
+    "Mystia 1.0 · Devlog de AKUMI",
+    "Diario de AKUMI del 2026-12-11. Mystia 1.0. Notas de la traducción de Touhou Mystia’s Izakaya."
+  ],
+  "/devlog/2026-12-16/": [
+    "akari-cli ya tiene arte ASCII · Devlog de AKUMI",
+    "Diario de AKUMI del 2026-12-16. akari-cli ya tiene arte ASCII. Actualización del README de Akari CLI."
+  ],
+  "/devlog/2026-12-21/": [
+    "Mystia 1.0.2 · Devlog de AKUMI",
+    "Diario de AKUMI del 2026-12-21. Mystia 1.0.2. Notas de la traducción de Touhou Mystia’s Izakaya."
+  ]
+}

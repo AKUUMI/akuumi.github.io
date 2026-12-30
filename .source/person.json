@@ -1,0 +1,21 @@
+{
+  "@type": "Person",
+  "@id": "https://akuumi.github.io/#akuumi",
+  "name": "AKUMI",
+  "alternateName": [
+    "AKUMI-P",
+    "AKAZUK1N"
+  ],
+  "url": "https://akuumi.github.io/sobre-mi/",
+  "sameAs": [
+    "https://github.com/AKUUMI"
+  ],
+  "knowsAbout": [
+    "Programación",
+    "Ingeniería inversa",
+    "Preservación de videojuegos",
+    "Localización al español latinoamericano",
+    "Producción musical"
+  ],
+  "description": "AKUMI, desarrollador independiente, traductor de videojuegos y productor musical de México."
+}
