@@ -25,6 +25,14 @@ const paths = [
 import pages from "./pages.json";
 const href = (path: string) => path === "inicio" ? "/" : "/" + path + "/";
 const route = () => location.pathname.replace(/^\/|\/$/g, "") || "inicio";
+function normalizeLegacyRoute() {
+  if (!location.hash.startsWith("#/")) return;
+  const legacy = new URL(location.hash.slice(1), location.origin);
+  const target = href(legacy.pathname.replace(/^\/|\/$/g, "") || "inicio");
+  if (legacy.origin === location.origin && Object.hasOwn(pages, target)) {
+    history.replaceState(history.state, "", target + (legacy.search || location.search) + legacy.hash);
+  }
+}
 function Threads() {
   return (
     <article>
@@ -241,7 +249,11 @@ function App() {
     script.textContent = JSON.stringify(data);
   }, [path]);
   useEffect(() => {
+    let current = path;
     function navigate() {
+      normalizeLegacyRoute();
+      if (route() === current) return;
+      current = route();
       const update = () => {
         flushSync(() => set(route()));
         document.querySelector("main")?.focus({ preventScroll: true });
@@ -267,9 +279,11 @@ function App() {
     }
     document.addEventListener("click", follow);
     window.addEventListener("popstate", navigate);
+    window.addEventListener("hashchange", navigate);
     return () => {
       document.removeEventListener("click", follow);
       window.removeEventListener("popstate", navigate);
+      window.removeEventListener("hashchange", navigate);
     };
   }, []);
   return (
@@ -335,6 +349,7 @@ function App() {
     </div>
   );
 }
+normalizeLegacyRoute();
 try {
   if (!sessionStorage.akumiVisit) {
     document.body.classList.add("intro");
