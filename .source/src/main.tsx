@@ -81,8 +81,12 @@ function Diary({ brief = false }) {
             <small>
               {l.date}　/　{l.category}
             </small>
-            <h3>{l.title}</h3>
-            <Markdown>{l.body}</Markdown>
+            <h3>
+              <a href={href("devlog/" + l.date)} style={{ color: "inherit", textDecoration: "inherit" }}>
+                {l.title}
+              </a>
+            </h3>
+            <Markdown>{l.body.split(/\r?\n\s*\r?\n/)[0]}</Markdown>
           </section>
         ),
       )}
