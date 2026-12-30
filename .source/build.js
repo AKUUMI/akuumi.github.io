@@ -54,3 +54,26 @@ for(const file of readdirSync('dist')){
 function fsCopy(file){
   writeFileSync('../'+file,readFileSync('dist/'+file))
 }
+
+import {createHash} from 'node:crypto'
+import {existsSync} from 'node:fs'
+
+// Una nueva huella del bundle no implica que haya cambiado el contenido.
+const manifest = 'lastmod.json'
+const previous = existsSync(manifest) ? JSON.parse(read(manifest)) : {}
+const revisions = {}
+const today = new Date().toISOString().slice(0,10)
+const entries = Object.keys(pages).map(path=>{
+  const html = read('..'+path+'index.html').replace(/<script type="module"[^>]+><\/script>/g,'')
+  const hash = createHash('sha256').update(html).digest('hex')
+  const date = previous[path]?.hash===hash ? previous[path].date : today
+  revisions[path] = {hash,date}
+  return '  <url><loc>'+new URL(path,base).href+'</loc><lastmod>'+date+'</lastmod></url>'
+})
+writeFileSync(manifest,JSON.stringify(revisions,null,2)+'\n')
+writeFileSync('../sitemap.xml', [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ...entries,
+  '</urlset>',''
+].join('\n'))
