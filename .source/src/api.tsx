@@ -7,24 +7,22 @@ type Releases = (typeof snapshot)["mystia-izakaya-es/releases"];
 function useGithub<T>(path: string) {
   const key = "akumi-1:" + path;
   const [state, set] = useState(() => {
-    try {
-      const item = JSON.parse(localStorage.getItem(key) || "null");
-      if (item?.data)
-        return {
-          data: item.data as T,
-          status:
-            Date.now() - item.time < 900000 ? "En caché" : "Actualizando…",
-        };
-    } catch {
-      /* almacenamiento desactivado */
-    }
     return {
       data: (snapshot as Record<string, unknown>)[path] as T | undefined,
       status: "Consultando GitHub…",
     };
   });
   useEffect(() => {
-    if (state.status === "En caché") return;
+    try {
+      const item = JSON.parse(localStorage.getItem(key) || "null");
+      if (item?.data) {
+        const fresh = Date.now() - item.time < 900000;
+        set({data:item.data as T, status:fresh ? "En caché" : "Actualizando…"});
+        if (fresh) return;
+      }
+    } catch {
+      /* almacenamiento desactivado */
+    }
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 8000);
     let active = true;

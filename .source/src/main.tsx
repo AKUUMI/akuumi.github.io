@@ -1,11 +1,8 @@
 import { useState, useEffect } from "react";
-import { createRoot } from "react-dom/client";
 import { flushSync } from "react-dom";
 import Markdown from "react-markdown";
 import { projects, gh, translations, friends, logs } from "./data";
 import { Stats, Translation, Profile } from "./api";
-import "@fontsource/almendra-sc/latin-400.css";
-import "./style.css";
 const menu = [
   "Inicio",
   "Traducciones",
@@ -24,8 +21,8 @@ const paths = [
 ];
 import pages from "./pages.json";
 const href = (path: string) => path === "inicio" ? "/" : "/" + path + "/";
-const route = () => location.pathname.replace(/^\/|\/$/g, "") || "inicio";
-function normalizeLegacyRoute() {
+export const route = () => location.pathname.replace(/^\/|\/$/g, "") || "inicio";
+export function normalizeLegacyRoute() {
   if (!location.hash.startsWith("#/")) return;
   const legacy = new URL(location.hash.slice(1), location.origin);
   const target = href(legacy.pathname.replace(/^\/|\/$/g, "") || "inicio");
@@ -222,8 +219,8 @@ function Page({ path }: { path: string }) {
       );
   }
 }
-function App() {
-  const [path, set] = useState(route);
+export function App({ initial }: { initial: string }) {
+  const [path, set] = useState(initial);
   const [dark, toggle] = useState(false);
 
   const active = paths.indexOf(path.split("/")[0]);
@@ -349,13 +346,3 @@ function App() {
     </div>
   );
 }
-normalizeLegacyRoute();
-try {
-  if (!sessionStorage.akumiVisit) {
-    document.body.classList.add("intro");
-    sessionStorage.akumiVisit = "1";
-  }
-} catch {
-  /* navegación privada */
-}
-createRoot(document.getElementById("root")!).render(<App />);

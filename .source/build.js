@@ -19,6 +19,8 @@ const style = readdirSync('..').find(name=>/^index-.*\.css$/.test(name))
 const compiledStyle = readdirSync('dist').find(name=>name.endsWith('.css'))
 if(read('dist/'+compiledStyle).trim()!==read('../'+style).trim())throw Error('Revisar cambios de CSS')
 const template = read('dist/index.html').replace(compiledStyle,style)
+await build({publicDir:false,build:{ssr:'src/main.tsx',outDir:'.server/render'}})
+const {App} = await import(pathToFileURL(resolve('.server/render/main.js')).href)
 const site = {'@type':'WebSite','@id':base+'#website',url:base,name:person.name,author:{'@id':person['@id']}}
 for(const [path,[title,description]] of Object.entries(pages)){
   const url = new URL(path,base).href
@@ -28,7 +30,10 @@ for(const [path,[title,description]] of Object.entries(pages)){
     isPartOf:{'@id':site['@id']},...(profile?{mainEntity:{'@id':person['@id']}}:{})
   }
   const graph = {'@context':'https://schema.org','@graph':[person,site,page]}
+  const initial = path.slice(1,-1) || 'inicio'
+  const content = renderToString(createElement(App,{initial}))
   const html = template
+    .replace('<div id="root"></div>',()=>'<div id="root">'+content+'</div>')
     .replace(/<title>.*?<\/title>/, '<title>'+title+'</title>')
     .replace(/<link rel="canonical".*?>/, '<link rel="canonical" href="'+url+'" />')
     .replace(/<meta (name|property)="([^"]+)" content="([^"]*)"\s*\/>/g,(tag,attr,key)=>{
