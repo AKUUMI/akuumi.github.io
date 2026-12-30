@@ -1,46 +1,46 @@
 {
   "/": {
-    "hash": "ab1a3e2b30b959540bf5e7a18ba71b0d4c83d20649022e724d43781b5a80ff1a",
+    "hash": "7df1ef233095898c50861647285218eac059f115cb49d20c9d418eda2998e1f5",
     "date": "2026-12-30"
   },
   "/traducciones/": {
-    "hash": "9803b3758c284a57dba96d49286e0a2d3d93aedee950dbda23b504d4604118c7",
+    "hash": "479125c7e792e09ee547a2c3a80f9eb5683d83ea258e4c5910538938a59ca201",
     "date": "2026-12-30"
   },
   "/proyectos/": {
-    "hash": "f44bd051cb25dfe3f9e3df4d5b74c0cf4060509ebefcfce446abd1b47416e0cd",
+    "hash": "f82fd09843deca01ddb61318dc13d5fd92cedf1b26337116f6a5e5815c74a537",
     "date": "2026-12-30"
   },
   "/proyectos/akari/": {
-    "hash": "f10449c0da7ac20a17890fac57fd115292db94885d457664c097707672122b77",
+    "hash": "4628dd5bc4a2bbd82b3494e454aff7bd1c9be9bd56cf3b42c2513771b1a12ed2",
     "date": "2026-12-30"
   },
   "/devlog/": {
-    "hash": "52e138dec4bc9a7081c9bc673491b52821fb8dde55366d6438a9562ae47df139",
+    "hash": "00a122b455abdcfd04122c8f31dd5ff3c8828f8b67d3380ffe46cee7c1d74ab1",
     "date": "2026-12-30"
   },
   "/sobre-mi/": {
-    "hash": "7fa885b710f4a8ed3b9b0e3caa11fd634d408c354d7f4c574706763af1313466",
+    "hash": "46b8258d6dfcd3b327d665c3bab6ead4646d1ff8a5c4855104d7180bcadbdebd",
     "date": "2026-12-30"
   },
   "/links/": {
-    "hash": "9b5e43aad6b497f1098aecd14d6517cdca74dd553b6b5d81057112129323028f",
+    "hash": "63c336be9c1632a33b9640625f27e3282377ad557ab1763eee1e2d6d27248b54",
     "date": "2026-12-30"
   },
   "/devlog/2026-12-10/": {
-    "hash": "9069682ffe80db156068214c200332dca8746ed20576f7c29bd2ff98645458df",
+    "hash": "003e0b124558dcc81b3c6820f24330131b2623ab1a551971dd4be020f603ca77",
     "date": "2026-12-30"
   },
   "/devlog/2026-12-11/": {
-    "hash": "43b2b37e438c6f46496809757ac387a366afb08f0c5a68fa56725c757f6a8ca8",
+    "hash": "f345a97cfdaca52b1708111cf0b4c9dd17f4f41638a4603add722557bdd97717",
     "date": "2026-12-30"
   },
   "/devlog/2026-12-16/": {
-    "hash": "b692e0bca99261da36008314aced46f17ce6c68da15ffb28448dbbc3956e2c8e",
+    "hash": "4a72246c1fd3622df49f3a737b987fa0a5a51211441414ea3f535a4db34d0dd0",
     "date": "2026-12-30"
   },
   "/devlog/2026-12-21/": {
-    "hash": "c2bc3831ad132d0d52ebc35afecaf398a775a8c5342c03dc83a5d64dc89b7e30",
+    "hash": "3b6fb276f895bae1499723c57a83b6b98ba68cdbf946cafe57714b961365fc1b",
     "date": "2026-12-30"
   }
 }

@@ -41,7 +41,7 @@ function Threads() {
             <b>{p.name}</b>
             <small>{p.status}</small>
           </span>
-          <em>{p.kind} ↗</em>
+          <em>{p.kind} ⟶</em>
         </a>
       ))}
     </article>
@@ -111,7 +111,7 @@ function Page({ path }: { path: string }) {
             </p>
           )}
           {project.repo && <Stats repo={project.repo} />}
-          <a href={project.link}>{project.label} ↗</a>
+          <a href={project.link}>{project.label} ⟶</a>
           <hr />
           <a href="/proyectos/">← Proyectos</a>
         </section>
@@ -189,7 +189,7 @@ function Page({ path }: { path: string }) {
           <section>
             Soy AKUMI, desarrollador independiente, traductor de videojuegos, productor musical y estudiante de Ingeniería en Sistemas Computacionales de México. Me interesan la programación, la ingeniería inversa, la preservación de videojuegos, la localización al español latinoamericano y la producción musical. Aprendo por mi cuenta experimentando con software para entender cómo funcionan los juegos y hacer accesibles obras sin traducción oficial. Este sitio es mi espacio personal, portafolio, archivo de proyectos y diario de desarrollo.<h3>Intereses</h3>Me interesan la cultura japonesa, las novelas visuales, el horror psicológico, la literatura existencialista y la estética de los videojuegos de principios de los años 2000.<h3>En mis audífonos</h3>Como productor musical uso el alias AKUMI-P y como cantante, AKAZUK1N. En GitHub soy @AKUUMI. Mis influencias incluyen Vocaloid, la música electrónica japonesa, el rock alternativo y la música experimental.<h3>Proyectos</h3>Mi traducción publicada de Touhou Mystia’s Izakaya al español latinoamericano es independiente. Sister Paranoia es una traducción colaborativa al español latino en pruebas. Akari CLI permite ver anime desde la terminal. NEKOPARA Vol. 2 para PS3 es un proyecto privado de portabilidad e ingeniería inversa que desarrollo de forma experimental.
             <p>
-              <a href={gh}>GitHub · @AKUUMI ↗</a>
+              <a href={gh}>GitHub · @AKUUMI ⟶</a>
             </p>
           </section>
         </article>
@@ -317,7 +317,7 @@ export function App({ initial }: { initial: string }) {
                 aria-current={active === i ? "page" : undefined}
                 href={href(paths[i])}
               >
-                <i aria-hidden="true">{["♛", "✒", "♧", "✉", "♡", "✧"][i]}</i>
+                <i aria-hidden="true">{["♛", "❦", "♧", "❧", "♡", "✧"][i]}</i>
                 {n}
               </a>
             ))}
