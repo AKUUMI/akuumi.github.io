@@ -1,15 +1,15 @@
 {
   "/": [
     "AKUMI · Traducciones, software y música",
-    "Sitio oficial de AKUMI, desarrollador independiente, traductor de videojuegos y productor musical de México."
+    "Sitio oficial de AKUMI, desarrollador, traductor y productor musical de México. Traducciones de Touhou Mystia’s Izakaya y Sister Other Paranoia."
   ],
   "/traducciones/": [
-    "Traducciones de AKUMI · Touhou Mystia’s Izakaya",
-    "Parche de Touhou Mystia’s Izakaya en español latino para Windows. Descargas e instrucciones de instalación."
+    "Traducciones de AKUMI · Touhou Mystia’s Izakaya y Sister Other Paranoia",
+    "Parches en español latino para Windows x64 de Touhou Mystia’s Izakaya y Sister Other Paranoia. Descargas e instrucciones de instalación."
   ],
   "/proyectos/": [
     "Proyectos de AKUMI",
-    "Proyectos de software de AKUMI y documentación de Akari CLI para ver anime desde la terminal."
+    "Akari CLI, el proyecto experimental The Velvet Archive y las traducciones de Touhou Mystia’s Izakaya y Sister Other Paranoia."
   ],
   "/proyectos/akari/": [
     "Akari CLI · AKUMI",
@@ -17,11 +17,11 @@
   ],
   "/devlog/": [
     "Diario de desarrollo · AKUMI",
-    "Notas de desarrollo sobre Akari CLI y las versiones de la traducción de Touhou Mystia’s Izakaya."
+    "Notas de desarrollo sobre Akari CLI y las traducciones de Touhou Mystia’s Izakaya y Sister Other Paranoia."
   ],
   "/sobre-mi/": [
     "¿Quién es AKUMI? · Sobre mí",
-    "Conoce a AKUMI, sus traducciones al español latino, proyectos de programación y su música como productor (AKUMI-P) y cantante (AKAZUK1N)."
+    "Conoce a AKUMI, sus traducciones de Touhou Mystia’s Izakaya y Sister Other Paranoia, sus proyectos y su música como AKUMI-P y AKAZUK1N."
   ],
   "/links/": [
     "Enlaces · AKUMI",
@@ -42,5 +42,13 @@
   "/devlog/2026-12-21/": [
     "Mystia 1.0.2 · Devlog de AKUMI",
     "Diario de AKUMI del 2026-12-21. Mystia 1.0.2. Notas de la traducción de Touhou Mystia’s Izakaya."
+  ],
+  "/proyectos/the-velvet-archive/": [
+    "The Velvet Archive · AKUMI",
+    "Enciclopedia experimental de fusiones de Persona 3 Reload, Persona 4 Golden y Persona 5 Royal desarrollada principalmente mediante vibe coding con Codex."
+  ],
+  "/devlog/2026-12-31/": [
+    "Sister Paranoia 1.0 · Devlog de AKUMI",
+    "Traducción manual de Sister Other Paranoia al español latino junto a Yūki y debut de Localization Studio."
   ]
 }

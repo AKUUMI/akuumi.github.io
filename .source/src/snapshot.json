@@ -66,5 +66,36 @@
     "html_url": "https://github.com/AKUUMI",
     "avatar_url": "https://avatars.githubusercontent.com/u/228841936?v=4",
     "bio": "꒰ 壊れそう ꒱ AKUMI · systems student"
-  }
+  },
+  "sister-other-paranoia-es": {
+    "pushed_at": "2027-01-01T02:33:14Z",
+    "stargazers_count": 0
+  },
+  "the-velvet-archive": {
+    "pushed_at": "2027-01-01T02:29:20Z",
+    "stargazers_count": 0
+  },
+  "sister-other-paranoia-es/releases": [
+    {
+      "tag_name": "v1.0",
+      "published_at": "2027-01-01T02:33:15Z",
+      "body": null,
+      "html_url": "https://github.com/AKUUMI/sister-other-paranoia-es/releases/tag/v1.0",
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "Sister-Other-Paranoia-ES-Latino-1.0.zip",
+          "browser_download_url": "https://github.com/AKUUMI/sister-other-paranoia-es/releases/download/v1.0/Sister-Other-Paranoia-ES-Latino-1.0.zip",
+          "download_count": 0,
+          "digest": "sha256:e83d401aa6baec7657277a87d20a2e9c9cc22e8e79e3f3cd3a0c73103a20f029"
+        },
+        {
+          "name": "Sister-Other-Paranoia-ES-Latino-1.0.zip.sha256",
+          "browser_download_url": "https://github.com/AKUUMI/sister-other-paranoia-es/releases/download/v1.0/Sister-Other-Paranoia-ES-Latino-1.0.zip.sha256",
+          "download_count": 0,
+          "digest": "sha256:b41af58e0d0501b05d482d37029f9c664c5f4ba35694a1fc5f044414edc5e712"
+        }
+      ]
+    }
+  ]
 }

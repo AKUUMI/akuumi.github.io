@@ -19,6 +19,7 @@ const paths = [
   "sobre-mi",
   "links",
 ];
+import snapshot from "./snapshot.json";
 import pages from "./pages.json";
 const href = (path: string) => path === "inicio" ? "/" : "/" + path + "/";
 export const route = () => location.pathname.replace(/^\/|\/$/g, "") || "inicio";
@@ -110,6 +111,13 @@ function Page({ path }: { path: string }) {
               </a>
             </p>
           )}
+          {project.id === "the-velvet-archive" && (
+            <>
+              <p>Más de 18,000 páginas de documentación y herramientas de consulta. Nació de una broma entre amigos y fue desarrollado principalmente mediante vibe coding con Codex.</p>
+              <p>Un proyecto experimental hecho por diversión.</p>
+              <p><a href={gh + "/" + project.repo}>GitHub</a></p>
+            </>
+          )}
           {project.repo && <Stats repo={project.repo} />}
           <a href={project.link}>{project.label} ⟶</a>
           <hr />
@@ -150,13 +158,21 @@ function Page({ path }: { path: string }) {
               Estudio ingeniería en sistemas en México. Aquí guardo mis
               traducciones y los proyectos que hago en mis ratos libres.
             </div>
-            <a className="feature" href="/traducciones/">
-              <span>
-                <b>{translations[0].name}</b>
-                <small>Español latino · Windows x64</small>
-              </span>
-              <strong>Descargar ↓</strong>
-            </a>
+            {translations.map((item) => (
+              <a
+                key={item.repo}
+                className="feature"
+                href={item.repo === "sister-other-paranoia-es"
+                  ? snapshot["sister-other-paranoia-es/releases"][0].assets.find((asset) => asset.name.endsWith(".zip"))?.browser_download_url
+                  : "/traducciones/"}
+              >
+                <span>
+                  <b>{item.name}</b>
+                  <small>{item.language} · Windows x64</small>
+                </span>
+                <strong>Descargar ↓</strong>
+              </a>
+            ))}
             <Diary brief />
           </div>
         </>
@@ -172,7 +188,7 @@ function Page({ path }: { path: string }) {
           <article>
             <h2>Traducciones</h2>
             {translations.map((t) => (
-              <a key={t.repo} className="row" href="/traducciones/">
+              <a key={t.repo} className="row" href={"/traducciones/#" + t.repo}>
                 {t.name} · {t.language}
               </a>
             ))}
@@ -187,7 +203,9 @@ function Page({ path }: { path: string }) {
         <article>
           <h2>Sobre mí</h2>
           <section>
-            Soy AKUMI, desarrollador independiente, traductor de videojuegos, productor musical y estudiante de Ingeniería en Sistemas Computacionales de México. Me interesan la programación, la ingeniería inversa, la preservación de videojuegos, la localización al español latinoamericano y la producción musical. Aprendo por mi cuenta experimentando con software para entender cómo funcionan los juegos y hacer accesibles obras sin traducción oficial. Este sitio es mi espacio personal, portafolio, archivo de proyectos y diario de desarrollo.<h3>Intereses</h3>Me interesan la cultura japonesa, las novelas visuales, el horror psicológico, la literatura existencialista y la estética de los videojuegos de principios de los años 2000.<h3>En mis audífonos</h3>Como productor musical uso el alias AKUMI-P y como cantante, AKAZUK1N. En GitHub soy @AKUUMI. Mis influencias incluyen Vocaloid, la música electrónica japonesa, el rock alternativo y la música experimental.<h3>Proyectos</h3>Mi traducción publicada de Touhou Mystia’s Izakaya al español latinoamericano es independiente. Sister Paranoia es una traducción colaborativa al español latino en pruebas. Akari CLI permite ver anime desde la terminal. NEKOPARA Vol. 2 para PS3 es un proyecto privado de portabilidad e ingeniería inversa que desarrollo de forma experimental.
+            Soy AKUMI, desarrollador independiente, traductor de videojuegos, productor musical y estudiante de Ingeniería en Sistemas Computacionales de México. Me interesan la programación, la ingeniería inversa, la preservación de videojuegos, la localización al español latinoamericano y la producción musical. Aprendo por mi cuenta experimentando con software para entender cómo funcionan los juegos y hacer accesibles obras sin traducción oficial. Este sitio es mi espacio personal, portafolio, archivo de proyectos y diario de desarrollo.<h3>Intereses</h3>Me interesan la cultura japonesa, las novelas visuales, el horror psicológico, la literatura existencialista y la estética de los videojuegos de principios de los años 2000.<h3>En mis audífonos</h3>Como productor musical uso el alias AKUMI-P y como cantante, AKAZUK1N. En GitHub soy @AKUUMI. Mis influencias incluyen Vocaloid, la música electrónica japonesa, el rock alternativo y la música experimental.<h3>Proyectos</h3>Mis traducciones publicadas al español latinoamericano incluyen Touhou Mystia’s Izakaya y Sister Other Paranoia. Esta última fue realizada junto a Yūki utilizando Localization Studio, mi propio framework de localización.
+            <p>Akari CLI permite ver anime desde la terminal. NEKOPARA Vol. 2 para PS3 es un proyecto privado de portabilidad e ingeniería inversa que desarrollo de forma experimental.</p>
+            <p>También hago proyectos por diversión, como The Velvet Archive, un archivo dedicado a los sistemas de fusión de Persona.</p>
             <p>
               <a href={gh}>GitHub · @AKUUMI ⟶</a>
             </p>

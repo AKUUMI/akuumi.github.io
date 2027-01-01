@@ -86,10 +86,17 @@ export function Translation({ item }: { item: (typeof translations)[number] }) {
   const sha = latest?.assets.find((a) => a.name === zip?.name + ".sha256");
   const repo = gh + "/" + item.repo;
   return (
-    <article>
+    <article id={item.repo}>
       <h2>{item.name}</h2>
       <div className="pad">
         <b>{item.language}</b> · Windows x64
+        {item.repo === "sister-other-paranoia-es" && (
+          <>
+            {" · Steam"}
+            <p>Traducción completa realizada junto a Yūki. Es el primer parche desarrollado utilizando Localization Studio, mi propio framework de localización.</p>
+            <p>La traducción fue realizada manualmente, sin inteligencia artificial generativa ni traducción automática para los diálogos.</p>
+          </>
+        )}
         {item.repo === "mystia-izakaya-es" && (
           <p>
             Con el juego base basta. La traducción de los DLC todavía es
@@ -114,7 +121,7 @@ export function Translation({ item }: { item: (typeof translations)[number] }) {
         </p>
         <p>
           <a href={repo}>GitHub</a>　<a href={item.steam}>Steam</a>　
-          <a href={item.nexus}>Nexus Mods</a>
+          {item.nexus && <a href={item.nexus}>Nexus Mods</a>}
         </p>
         <h3>Instalación</h3>
         <ol>

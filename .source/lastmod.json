@@ -1,27 +1,27 @@
 {
   "/": {
-    "hash": "7df1ef233095898c50861647285218eac059f115cb49d20c9d418eda2998e1f5",
-    "date": "2026-12-30"
+    "hash": "06bb590fa0fbf16c0ecc11ef13766826bc46732630a4c044d0aa48e847224977",
+    "date": "2026-12-31"
   },
   "/traducciones/": {
-    "hash": "479125c7e792e09ee547a2c3a80f9eb5683d83ea258e4c5910538938a59ca201",
-    "date": "2026-12-30"
+    "hash": "d55b960df4500eba2b8267ab22778749ac5ee60e2d079a87ab1358f338cf1752",
+    "date": "2026-12-31"
   },
   "/proyectos/": {
-    "hash": "f82fd09843deca01ddb61318dc13d5fd92cedf1b26337116f6a5e5815c74a537",
-    "date": "2026-12-30"
+    "hash": "40fab1350307eba3c57586578b7ecd8b8e64c119ad859fd4d5d70af920fe9774",
+    "date": "2026-12-31"
   },
   "/proyectos/akari/": {
     "hash": "4628dd5bc4a2bbd82b3494e454aff7bd1c9be9bd56cf3b42c2513771b1a12ed2",
     "date": "2026-12-30"
   },
   "/devlog/": {
-    "hash": "00a122b455abdcfd04122c8f31dd5ff3c8828f8b67d3380ffe46cee7c1d74ab1",
-    "date": "2026-12-30"
+    "hash": "23055e6e01f8dc19dede1f02a1a95291ffe955959e5149f73c6f04af5817c49e",
+    "date": "2026-12-31"
   },
   "/sobre-mi/": {
-    "hash": "46b8258d6dfcd3b327d665c3bab6ead4646d1ff8a5c4855104d7180bcadbdebd",
-    "date": "2026-12-30"
+    "hash": "9bb44bb9e0ae1dfc40d602956f1199a40286e095b0f2707d26c72896a3d666dc",
+    "date": "2026-12-31"
   },
   "/links/": {
     "hash": "63c336be9c1632a33b9640625f27e3282377ad557ab1763eee1e2d6d27248b54",
@@ -42,5 +42,13 @@
   "/devlog/2026-12-21/": {
     "hash": "3b6fb276f895bae1499723c57a83b6b98ba68cdbf946cafe57714b961365fc1b",
     "date": "2026-12-30"
+  },
+  "/proyectos/the-velvet-archive/": {
+    "hash": "6f1b75b305b70e741344d8cd6b3717527afab3e3f27b14f939f6d26f01175fba",
+    "date": "2026-12-31"
+  },
+  "/devlog/2026-12-31/": {
+    "hash": "ac0b61d09c279980200961fff31d016d98cd5b518697ca377c11e3c38f2ffdcc",
+    "date": "2026-12-31"
   }
 }
